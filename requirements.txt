@@ -1,0 +1,2 @@
+# torch==2.9.1  # install manually via https://pytorch.org
+torchinfo==1.8.0
